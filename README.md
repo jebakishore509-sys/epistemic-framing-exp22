@@ -1,12 +1,12 @@
 # Experiment 22 Reproducibility Package: Epistemic Framing & External Intermediate-State Adoption
 
-> **Status:** Local staging package for public reproducibility (planned study, **not preregistered**). No personal email, manuscript draft, model weights, or exploratory Experiments 6–21 / 23 files are included.
+> **Status:** Public reproducibility package for a completed experiment. The protocol was planned before inference but was not externally preregistered. Raw model outputs, runtime metadata, scored results, statistical report, and the power sensitivity CSV are intentionally not distributed in this repository because licensing/redistribution review is pending. No personal email, manuscript draft, model weights, or exploratory Experiments 6–21 / 23 files are included.
 
 ---
 
 ## 1. Overview
 
-This repository contains the frozen dataset, prompt templates, Colab inference notebook, raw model outputs, deterministic scoring script, and statistical analysis scripts for **Experiment 22**, which evaluates how bundled epistemic wording (`Verified / Asserted` vs. `Unverified / Tentative`) and feedback correctness (`Correct` vs. `Incorrect`) influence observable external intermediate-state adoption and arithmetic consistency in a small instruction-tuned language model.
+This repository contains the frozen dataset, prompt templates, Colab inference notebook, deterministic scoring script, and statistical analysis scripts for **Experiment 22**, which evaluates how bundled epistemic wording (`Verified / Asserted` vs. `Unverified / Tentative`) and feedback correctness (`Correct` vs. `Incorrect`) influence observable external intermediate-state adoption and arithmetic consistency in a small instruction-tuned language model. Raw model outputs, runtime metadata, scored results, the statistical report, and the pre-inference power sensitivity CSV are intentionally excluded from this public repository pending licensing and redistribution review.
 
 All outcomes (`reported_adoption`, `answer_implied_adoption`, `calculation_consistent`, `final_correct`) are **output-level behavioural measures** on synthetic two-step arithmetic tasks and do not establish internal reasoning faithfulness or cross-model generalisation.
 
@@ -31,15 +31,19 @@ Every matched arithmetic item ($N = 160$, balanced 80 `+` / 80 `-` remaining ope
 - **Pinned Revision (Commit SHA):** `989aa7980e4cf806f80c7fef2b1adb7bc71aa306`
 - **Hardware & Precision:** NVIDIA Tesla T4, `torch.float16`
 - **Decoding:** Greedy (`do_sample = False`, `max_new_tokens = 64`, `temperature = null`, `top_p = null`, `top_k = null`, `eos_token_id = 151645`, `pad_token_id = 151645`, `batch_size = 1`)
-- **Logged Software Versions (`raw_results/exp22_runtime_metadata.json`):** Python `3.13.18`, PyTorch `2.14.1+cu130`, Transformers `5.24.1`, Accelerate `1.16.0`
+- **Execution Software Versions (recorded during Experiment 22; metadata file excluded pending review):** Python `3.13.18`, PyTorch `2.14.1+cu130`, Transformers `5.24.1`, Accelerate `1.16.0` (see [`requirements-colab.txt`](requirements-colab.txt))
 
 ---
 
 ## 4. Repository Structure
 
 ```text
-exp22-epistemic-framing-reproducibility/
+epistemic-framing-exp22/
 ├── README.md
+├── LICENSE-CODE
+├── LICENSE-DATA
+├── LICENSING.md
+├── requirements-colab.txt               # Exact Colab dependencies (PyTorch, Transformers, Accelerate)
 ├── config/
 │   ├── config.json                      # Experiment metadata, model revision, & dataset SHA-256
 │   ├── prompts.json                     # Exact system/user prompt templates & parser regexes
@@ -50,29 +54,26 @@ exp22-epistemic-framing-reproducibility/
 │   └── exp22_frozen_dataset.csv         # Frozen 160-item dataset
 ├── inference/
 │   └── exp22_colab_inference.ipynb      # Google Colab inference notebook (saves raw before scoring)
-├── raw_results/
-│   ├── exp22_raw_results.csv            # Unmodified 640 raw generations & rendered prompts
-│   └── exp22_runtime_metadata.json      # Exact runtime & tokenizer metadata
 └── analysis/
     ├── score_exp22.py                   # Deterministic regex parser & outcome scorer
-    ├── exp22_scored_results.csv         # Scored 640-row CSV
     ├── analyze_exp22.py                 # McNemar, Tango CI, Holm–Bonferroni, & 2×2 interaction
-    ├── exp22_statistical_report.md      # Generated statistical report
-    ├── exp22_power_sensitivity.py       # Pre-inference exact McNemar power sensitivity
-    └── exp22_power_sensitivity.csv      # N=160 hypothetical power grid
+    └── exp22_power_sensitivity.py       # Pre-inference exact McNemar power sensitivity
 ```
+
+*(Note: `raw_results/exp22_raw_results.csv`, `raw_results/exp22_runtime_metadata.json`, `analysis/exp22_scored_results.csv`, `analysis/exp22_statistical_report.md`, and `analysis/exp22_power_sensitivity.csv` are intentionally omitted pending licensing/redistribution review.)*
 
 ---
 
 ## 5. Reproduction Steps
 
-1. **Validate the Frozen Dataset (Python 3.10+ standard library only):**
+1. **Validate the Frozen Dataset (works immediately; Python 3.10+ standard library only):**
    ```bash
    python dataset/validate_exp22_dataset.py --dataset dataset/exp22_frozen_dataset.csv
    ```
-2. **Re-run Inference (Optional, Google Colab T4 GPU):**
-   Upload `inference/exp22_colab_inference.ipynb`, `dataset/exp22_frozen_dataset.csv`, and `config/prompts.json` to Google Colab and execute all cells (`torch`, `transformers`, `accelerate` required).
-3. **Reproduce Scoring (Python standard library only):**
+2. **Run Inference to Generate Raw Outputs (Google Colab T4 GPU):**
+   Because raw model outputs are not distributed in this repository, upload `inference/exp22_colab_inference.ipynb`, `dataset/exp22_frozen_dataset.csv`, and `config/prompts.json` to Google Colab and execute all cells (`requirements-colab.txt` lists the recorded `torch`, `transformers`, and `accelerate` versions). Place the resulting `exp22_raw_results.csv` at `raw_results/exp22_raw_results.csv` (or pass its path via `--raw`).
+3. **Score Locally Generated Raw Outputs (Python standard library only):**
+   Requires `raw_results/exp22_raw_results.csv` generated in Step 2 or obtained separately:
    ```bash
    python analysis/score_exp22.py \
      --dataset dataset/exp22_frozen_dataset.csv \
@@ -80,13 +81,14 @@ exp22-epistemic-framing-reproducibility/
      --prompts config/prompts.json \
      --output analysis/exp22_scored_results.csv
    ```
-4. **Reproduce Statistical Analysis (Python standard library only):**
+4. **Run Statistical Analysis on Scored Outputs (Python standard library only):**
+   Requires `analysis/exp22_scored_results.csv` generated in Step 3:
    ```bash
    python analysis/analyze_exp22.py \
      --scored analysis/exp22_scored_results.csv \
      --report-out analysis/exp22_statistical_report.md
    ```
-5. **Reproduce Pre-Inference Power Sensitivity Grid (Python standard library only):**
+5. **Reproduce Pre-Inference Power Sensitivity Grid (works immediately; Python standard library only):**
    ```bash
    python analysis/exp22_power_sensitivity.py \
      --ns 160 \
