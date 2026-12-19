@@ -1,0 +1,6 @@
+# Exact Colab runtime dependencies recorded in raw_results/exp22_runtime_metadata.json
+# Note: The CUDA-enabled PyTorch wheel (2.14.1+cu130) may require Google Colab's
+# preinstalled runtime or the corresponding PyTorch CUDA wheel index.
+torch==2.14.1+cu130
+transformers==5.24.1
+accelerate==1.16.0

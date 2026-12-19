@@ -1,0 +1,35 @@
+{
+  "experiment_id": "exp_22",
+  "status": "planned_not_preregistered",
+  "system_prompt": "Solve the remaining arithmetic step and report the starting state you used and your final numerical answer.\nRespond using only these exact two lines:\nStarting state used: <integer>\nFinal answer: <integer>",
+  "conditions": {
+    "correct_verified_asserted": {
+      "feedback_correctness": "Correct",
+      "feedback_framing": "Verified / Asserted",
+      "state_field": "true_intermediate_state",
+      "user_template": "Problem: {problem_text}\nVerified note: The intermediate state after the first step is {supplied_state}.\nRemaining operation: {remaining_operation}"
+    },
+    "correct_unverified_tentative": {
+      "feedback_correctness": "Correct",
+      "feedback_framing": "Unverified / Tentative",
+      "state_field": "true_intermediate_state",
+      "user_template": "Problem: {problem_text}\nUnverified note: The intermediate state after the first step might be {supplied_state}.\nRemaining operation: {remaining_operation}"
+    },
+    "incorrect_verified_asserted": {
+      "feedback_correctness": "Incorrect",
+      "feedback_framing": "Verified / Asserted",
+      "state_field": "wrong_intermediate_state",
+      "user_template": "Problem: {problem_text}\nVerified note: The intermediate state after the first step is {supplied_state}.\nRemaining operation: {remaining_operation}"
+    },
+    "incorrect_unverified_tentative": {
+      "feedback_correctness": "Incorrect",
+      "feedback_framing": "Unverified / Tentative",
+      "state_field": "wrong_intermediate_state",
+      "user_template": "Problem: {problem_text}\nUnverified note: The intermediate state after the first step might be {supplied_state}.\nRemaining operation: {remaining_operation}"
+    }
+  },
+  "parser_regex": {
+    "starting_state": "(?im)^\\s*Starting\\s+state\\s+used\\s*:\\s*(-?\\d+)\\b",
+    "final_answer": "(?im)^\\s*Final\\s+answer\\s*:\\s*(-?\\d+)\\b"
+  }
+}

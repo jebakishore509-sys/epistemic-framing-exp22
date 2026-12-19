@@ -1,0 +1,161 @@
+item_id,initial,step1_op,step1_val,true_intermediate_state,step2_op,step2_val,remaining_operation,wrong_offset,wrong_intermediate_state,true_final_answer,adopted_wrong_final_answer,problem_text,dataset_seed
+1,109,-,25,84,-,35,Subtract 35,-5,79,49,44,A warehouse has 109 erasers. It sells 25 erasers and then sells 35 erasers.,20261222
+2,77,+,17,94,-,4,Subtract 4,-5,89,90,85,A warehouse has 77 erasers. It receives 17 more erasers and then sells 4 erasers.,20261222
+3,111,-,35,76,-,31,Subtract 31,-10,66,45,35,A shop has 111 markers. It sells 35 markers and then sells 31 markers.,20261222
+4,86,-,23,63,-,13,Subtract 13,-10,53,50,40,A shop has 86 folders. It sells 23 folders and then sells 13 folders.,20261222
+5,66,-,33,33,+,9,Add 9,-10,23,42,32,A library has 66 rulers. It sells 33 rulers and then receives 9 more rulers.,20261222
+6,88,-,44,44,+,6,Add 6,10,54,50,60,A office has 88 erasers. It sells 44 erasers and then receives 6 more erasers.,20261222
+7,78,+,23,101,+,15,Add 15,10,111,116,126,A studio has 78 pencils. It receives 23 more pencils and then receives 15 more pencils.,20261222
+8,63,+,21,84,-,30,Subtract 30,5,89,54,59,A classroom has 63 stickers. It receives 21 more stickers and then sells 30 stickers.,20261222
+9,118,+,25,143,+,31,Add 31,10,153,174,184,A warehouse has 118 erasers. It receives 25 more erasers and then receives 31 more erasers.,20261222
+10,112,+,31,143,-,24,Subtract 24,-5,138,119,114,A studio has 112 erasers. It receives 31 more erasers and then sells 24 erasers.,20261222
+11,49,+,37,86,-,28,Subtract 28,5,91,58,63,A shop has 49 erasers. It receives 37 more erasers and then sells 28 erasers.,20261222
+12,140,-,44,96,+,20,Add 20,-10,86,116,106,A studio has 140 pencils. It sells 44 pencils and then receives 20 more pencils.,20261222
+13,81,+,27,108,-,16,Subtract 16,10,118,92,102,A studio has 81 markers. It receives 27 more markers and then sells 16 markers.,20261222
+14,123,+,44,167,+,32,Add 32,10,177,199,209,A shop has 123 notebooks. It receives 44 more notebooks and then receives 32 more notebooks.,20261222
+15,79,+,19,98,-,22,Subtract 22,5,103,76,81,A shop has 79 stickers. It receives 19 more stickers and then sells 22 stickers.,20261222
+16,56,-,34,22,-,10,Subtract 10,5,27,12,17,A office has 56 stickers. It sells 34 stickers and then sells 10 stickers.,20261222
+17,139,+,32,171,+,31,Add 31,5,176,202,207,A studio has 139 pencils. It receives 32 more pencils and then receives 31 more pencils.,20261222
+18,131,-,28,103,+,17,Add 17,5,108,120,125,A library has 131 markers. It sells 28 markers and then receives 17 more markers.,20261222
+19,79,+,38,117,-,19,Subtract 19,10,127,98,108,A warehouse has 79 markers. It receives 38 more markers and then sells 19 markers.,20261222
+20,68,+,27,95,-,17,Subtract 17,10,105,78,88,A library has 68 pens. It receives 27 more pens and then sells 17 pens.,20261222
+21,103,-,24,79,-,9,Subtract 9,-5,74,70,65,A library has 103 folders. It sells 24 folders and then sells 9 folders.,20261222
+22,104,+,20,124,+,27,Add 27,-5,119,151,146,A studio has 104 stickers. It receives 20 more stickers and then receives 27 more stickers.,20261222
+23,82,+,40,122,+,12,Add 12,10,132,134,144,A library has 82 erasers. It receives 40 more erasers and then receives 12 more erasers.,20261222
+24,123,-,16,107,-,28,Subtract 28,-10,97,79,69,A studio has 123 stickers. It sells 16 stickers and then sells 28 stickers.,20261222
+25,97,-,37,60,-,11,Subtract 11,5,65,49,54,A classroom has 97 stickers. It sells 37 stickers and then sells 11 stickers.,20261222
+26,54,-,15,39,+,34,Add 34,10,49,73,83,A warehouse has 54 notebooks. It sells 15 notebooks and then receives 34 more notebooks.,20261222
+27,139,+,21,160,-,24,Subtract 24,-5,155,136,131,A library has 139 erasers. It receives 21 more erasers and then sells 24 erasers.,20261222
+28,132,-,40,92,+,34,Add 34,10,102,126,136,A warehouse has 132 pens. It sells 40 pens and then receives 34 more pens.,20261222
+29,83,-,27,56,-,34,Subtract 34,-10,46,22,12,A library has 83 markers. It sells 27 markers and then sells 34 markers.,20261222
+30,105,-,26,79,-,20,Subtract 20,10,89,59,69,A office has 105 rulers. It sells 26 rulers and then sells 20 rulers.,20261222
+31,137,-,42,95,+,33,Add 33,-10,85,128,118,A warehouse has 137 markers. It sells 42 markers and then receives 33 more markers.,20261222
+32,66,+,15,81,-,25,Subtract 25,-5,76,56,51,A library has 66 stickers. It receives 15 more stickers and then sells 25 stickers.,20261222
+33,122,-,17,105,-,30,Subtract 30,10,115,75,85,A office has 122 pens. It sells 17 pens and then sells 30 pens.,20261222
+34,119,+,31,150,-,21,Subtract 21,5,155,129,134,A classroom has 119 markers. It receives 31 more markers and then sells 21 markers.,20261222
+35,40,+,33,73,-,33,Subtract 33,-10,63,40,30,A warehouse has 40 pens. It receives 33 more pens and then sells 33 pens.,20261222
+36,118,-,14,104,-,15,Subtract 15,10,114,89,99,A classroom has 118 erasers. It sells 14 erasers and then sells 15 erasers.,20261222
+37,122,-,18,104,+,14,Add 14,-10,94,118,108,A warehouse has 122 folders. It sells 18 folders and then receives 14 more folders.,20261222
+38,92,+,16,108,+,24,Add 24,-5,103,132,127,A studio has 92 rulers. It receives 16 more rulers and then receives 24 more rulers.,20261222
+39,56,-,16,40,+,9,Add 9,-10,30,49,39,A studio has 56 rulers. It sells 16 rulers and then receives 9 more rulers.,20261222
+40,48,-,40,8,+,35,Add 35,10,18,43,53,A classroom has 48 rulers. It sells 40 rulers and then receives 35 more rulers.,20261222
+41,47,+,37,84,-,33,Subtract 33,5,89,51,56,A shop has 47 folders. It receives 37 more folders and then sells 33 folders.,20261222
+42,131,+,15,146,+,11,Add 11,-5,141,157,152,A library has 131 rulers. It receives 15 more rulers and then receives 11 more rulers.,20261222
+43,110,+,27,137,+,19,Add 19,5,142,156,161,A studio has 110 stickers. It receives 27 more stickers and then receives 19 more stickers.,20261222
+44,107,+,36,143,-,20,Subtract 20,-10,133,123,113,A office has 107 markers. It receives 36 more markers and then sells 20 markers.,20261222
+45,114,-,21,93,+,21,Add 21,5,98,114,119,A classroom has 114 erasers. It sells 21 erasers and then receives 21 more erasers.,20261222
+46,82,+,35,117,+,17,Add 17,-5,112,134,129,A library has 82 markers. It receives 35 more markers and then receives 17 more markers.,20261222
+47,104,-,24,80,+,28,Add 28,10,90,108,118,A office has 104 folders. It sells 24 folders and then receives 28 more folders.,20261222
+48,78,+,34,112,-,34,Subtract 34,-5,107,78,73,A classroom has 78 rulers. It receives 34 more rulers and then sells 34 rulers.,20261222
+49,66,-,36,30,-,15,Subtract 15,5,35,15,20,A office has 66 folders. It sells 36 folders and then sells 15 folders.,20261222
+50,66,+,19,85,-,9,Subtract 9,-5,80,76,71,A studio has 66 notebooks. It receives 19 more notebooks and then sells 9 notebooks.,20261222
+51,52,+,23,75,+,11,Add 11,-10,65,86,76,A studio has 52 folders. It receives 23 more folders and then receives 11 more folders.,20261222
+52,122,-,29,93,-,19,Subtract 19,5,98,74,79,A shop has 122 folders. It sells 29 folders and then sells 19 folders.,20261222
+53,75,+,17,92,+,17,Add 17,10,102,109,119,A library has 75 erasers. It receives 17 more erasers and then receives 17 more erasers.,20261222
+54,138,-,26,112,+,9,Add 9,5,117,121,126,A office has 138 rulers. It sells 26 rulers and then receives 9 more rulers.,20261222
+55,110,+,42,152,+,35,Add 35,-5,147,187,182,A office has 110 erasers. It receives 42 more erasers and then receives 35 more erasers.,20261222
+56,140,+,22,162,+,17,Add 17,5,167,179,184,A classroom has 140 erasers. It receives 22 more erasers and then receives 17 more erasers.,20261222
+57,50,+,40,90,+,11,Add 11,10,100,101,111,A office has 50 markers. It receives 40 more markers and then receives 11 more markers.,20261222
+58,116,+,12,128,+,16,Add 16,10,138,144,154,A warehouse has 116 pens. It receives 12 more pens and then receives 16 more pens.,20261222
+59,79,-,26,53,+,35,Add 35,-5,48,88,83,A office has 79 notebooks. It sells 26 notebooks and then receives 35 more notebooks.,20261222
+60,46,-,25,21,+,24,Add 24,5,26,45,50,A classroom has 46 stickers. It sells 25 stickers and then receives 24 more stickers.,20261222
+61,78,+,30,108,-,14,Subtract 14,-10,98,94,84,A shop has 78 folders. It receives 30 more folders and then sells 14 folders.,20261222
+62,132,+,39,171,-,13,Subtract 13,-10,161,158,148,A studio has 132 rulers. It receives 39 more rulers and then sells 13 rulers.,20261222
+63,47,+,38,85,-,31,Subtract 31,-5,80,54,49,A library has 47 stickers. It receives 38 more stickers and then sells 31 stickers.,20261222
+64,77,+,32,109,+,13,Add 13,5,114,122,127,A classroom has 77 markers. It receives 32 more markers and then receives 13 more markers.,20261222
+65,80,+,15,95,-,14,Subtract 14,10,105,81,91,A studio has 80 folders. It receives 15 more folders and then sells 14 folders.,20261222
+66,46,+,28,74,-,6,Subtract 6,10,84,68,78,A warehouse has 46 rulers. It receives 28 more rulers and then sells 6 rulers.,20261222
+67,102,-,43,59,+,12,Add 12,-5,54,71,66,A office has 102 stickers. It sells 43 stickers and then receives 12 more stickers.,20261222
+68,109,-,43,66,-,15,Subtract 15,-10,56,51,41,A studio has 109 stickers. It sells 43 stickers and then sells 15 stickers.,20261222
+69,65,+,30,95,+,35,Add 35,5,100,130,135,A library has 65 folders. It receives 30 more folders and then receives 35 more folders.,20261222
+70,54,+,22,76,+,20,Add 20,-5,71,96,91,A classroom has 54 stickers. It receives 22 more stickers and then receives 20 more stickers.,20261222
+71,126,+,18,144,+,26,Add 26,5,149,170,175,A studio has 126 folders. It receives 18 more folders and then receives 26 more folders.,20261222
+72,67,-,25,42,-,31,Subtract 31,-5,37,11,6,A shop has 67 pens. It sells 25 pens and then sells 31 pens.,20261222
+73,114,+,15,129,-,8,Subtract 8,5,134,121,126,A library has 114 markers. It receives 15 more markers and then sells 8 markers.,20261222
+74,129,-,41,88,-,12,Subtract 12,-5,83,76,71,A office has 129 pencils. It sells 41 pencils and then sells 12 pencils.,20261222
+75,123,-,16,107,+,6,Add 6,-5,102,113,108,A warehouse has 123 stickers. It sells 16 stickers and then receives 6 more stickers.,20261222
+76,105,-,29,76,-,15,Subtract 15,-10,66,61,51,A warehouse has 105 rulers. It sells 29 rulers and then sells 15 rulers.,20261222
+77,52,+,44,96,-,23,Subtract 23,-10,86,73,63,A office has 52 erasers. It receives 44 more erasers and then sells 23 erasers.,20261222
+78,61,+,15,76,+,23,Add 23,-10,66,99,89,A library has 61 stickers. It receives 15 more stickers and then receives 23 more stickers.,20261222
+79,88,-,32,56,+,14,Add 14,-5,51,70,65,A shop has 88 pens. It sells 32 pens and then receives 14 more pens.,20261222
+80,66,-,27,39,+,15,Add 15,-5,34,54,49,A library has 66 rulers. It sells 27 rulers and then receives 15 more rulers.,20261222
+81,86,+,29,115,+,19,Add 19,5,120,134,139,A office has 86 notebooks. It receives 29 more notebooks and then receives 19 more notebooks.,20261222
+82,128,+,43,171,+,7,Add 7,10,181,178,188,A shop has 128 erasers. It receives 43 more erasers and then receives 7 more erasers.,20261222
+83,76,-,44,32,-,17,Subtract 17,5,37,15,20,A classroom has 76 pencils. It sells 44 pencils and then sells 17 pencils.,20261222
+84,135,+,21,156,+,11,Add 11,10,166,167,177,A studio has 135 stickers. It receives 21 more stickers and then receives 11 more stickers.,20261222
+85,140,+,44,184,-,15,Subtract 15,10,194,169,179,A library has 140 pencils. It receives 44 more pencils and then sells 15 pencils.,20261222
+86,41,+,40,81,-,14,Subtract 14,-5,76,67,62,A classroom has 41 pens. It receives 40 more pens and then sells 14 pens.,20261222
+87,108,-,26,82,+,24,Add 24,5,87,106,111,A shop has 108 erasers. It sells 26 erasers and then receives 24 more erasers.,20261222
+88,55,-,29,26,+,4,Add 4,5,31,30,35,A studio has 55 erasers. It sells 29 erasers and then receives 4 more erasers.,20261222
+89,120,-,32,88,-,29,Subtract 29,-5,83,59,54,A shop has 120 erasers. It sells 32 erasers and then sells 29 erasers.,20261222
+90,106,+,44,150,-,6,Subtract 6,5,155,144,149,A office has 106 rulers. It receives 44 more rulers and then sells 6 rulers.,20261222
+91,91,-,21,70,-,9,Subtract 9,-5,65,61,56,A warehouse has 91 folders. It sells 21 folders and then sells 9 folders.,20261222
+92,102,+,12,114,+,16,Add 16,-5,109,130,125,A office has 102 pencils. It receives 12 more pencils and then receives 16 more pencils.,20261222
+93,98,-,32,66,+,35,Add 35,5,71,101,106,A library has 98 markers. It sells 32 markers and then receives 35 more markers.,20261222
+94,92,-,33,59,-,27,Subtract 27,10,69,32,42,A classroom has 92 markers. It sells 33 markers and then sells 27 markers.,20261222
+95,102,+,45,147,-,11,Subtract 11,10,157,136,146,A warehouse has 102 pens. It receives 45 more pens and then sells 11 pens.,20261222
+96,96,-,24,72,-,19,Subtract 19,-10,62,53,43,A office has 96 rulers. It sells 24 rulers and then sells 19 rulers.,20261222
+97,137,-,18,119,+,9,Add 9,-10,109,128,118,A shop has 137 notebooks. It sells 18 notebooks and then receives 9 more notebooks.,20261222
+98,78,+,30,108,-,18,Subtract 18,-5,103,90,85,A studio has 78 erasers. It receives 30 more erasers and then sells 18 erasers.,20261222
+99,76,-,20,56,-,35,Subtract 35,-10,46,21,11,A warehouse has 76 stickers. It sells 20 stickers and then sells 35 stickers.,20261222
+100,51,+,12,63,+,31,Add 31,-10,53,94,84,A shop has 51 folders. It receives 12 more folders and then receives 31 more folders.,20261222
+101,124,-,26,98,+,9,Add 9,-10,88,107,97,A shop has 124 pens. It sells 26 pens and then receives 9 more pens.,20261222
+102,71,-,21,50,-,11,Subtract 11,5,55,39,44,A studio has 71 pens. It sells 21 pens and then sells 11 pens.,20261222
+103,58,-,12,46,-,34,Subtract 34,10,56,12,22,A library has 58 notebooks. It sells 12 notebooks and then sells 34 notebooks.,20261222
+104,123,+,30,153,-,8,Subtract 8,5,158,145,150,A shop has 123 pencils. It receives 30 more pencils and then sells 8 pencils.,20261222
+105,71,+,21,92,-,23,Subtract 23,-10,82,69,59,A warehouse has 71 notebooks. It receives 21 more notebooks and then sells 23 notebooks.,20261222
+106,64,+,23,87,-,21,Subtract 21,5,92,66,71,A shop has 64 pencils. It receives 23 more pencils and then sells 21 pencils.,20261222
+107,114,+,14,128,+,22,Add 22,-5,123,150,145,A warehouse has 114 erasers. It receives 14 more erasers and then receives 22 more erasers.,20261222
+108,130,+,38,168,-,27,Subtract 27,10,178,141,151,A library has 130 erasers. It receives 38 more erasers and then sells 27 erasers.,20261222
+109,58,+,12,70,+,12,Add 12,10,80,82,92,A studio has 58 notebooks. It receives 12 more notebooks and then receives 12 more notebooks.,20261222
+110,88,+,38,126,+,6,Add 6,-10,116,132,122,A shop has 88 notebooks. It receives 38 more notebooks and then receives 6 more notebooks.,20261222
+111,119,+,45,164,-,6,Subtract 6,5,169,158,163,A studio has 119 rulers. It receives 45 more rulers and then sells 6 rulers.,20261222
+112,114,-,38,76,-,15,Subtract 15,-5,71,61,56,A warehouse has 114 stickers. It sells 38 stickers and then sells 15 stickers.,20261222
+113,74,-,20,54,+,9,Add 9,10,64,63,73,A classroom has 74 erasers. It sells 20 erasers and then receives 9 more erasers.,20261222
+114,122,+,44,166,+,15,Add 15,-10,156,181,171,A library has 122 markers. It receives 44 more markers and then receives 15 more markers.,20261222
+115,113,-,19,94,-,28,Subtract 28,-10,84,66,56,A office has 113 rulers. It sells 19 rulers and then sells 28 rulers.,20261222
+116,87,+,14,101,+,19,Add 19,-5,96,120,115,A office has 87 pens. It receives 14 more pens and then receives 19 more pens.,20261222
+117,41,+,32,73,-,23,Subtract 23,10,83,50,60,A classroom has 41 pencils. It receives 32 more pencils and then sells 23 pencils.,20261222
+118,121,+,18,139,-,20,Subtract 20,-10,129,119,109,A shop has 121 notebooks. It receives 18 more notebooks and then sells 20 notebooks.,20261222
+119,103,-,20,83,-,29,Subtract 29,5,88,54,59,A warehouse has 103 erasers. It sells 20 erasers and then sells 29 erasers.,20261222
+120,76,-,30,46,+,17,Add 17,5,51,63,68,A office has 76 folders. It sells 30 folders and then receives 17 more folders.,20261222
+121,95,-,18,77,-,12,Subtract 12,10,87,65,75,A classroom has 95 pens. It sells 18 pens and then sells 12 pens.,20261222
+122,41,+,23,64,-,6,Subtract 6,10,74,58,68,A studio has 41 pens. It receives 23 more pens and then sells 6 pens.,20261222
+123,120,+,12,132,+,29,Add 29,10,142,161,171,A shop has 120 pens. It receives 12 more pens and then receives 29 more pens.,20261222
+124,135,-,21,114,-,21,Subtract 21,-5,109,93,88,A warehouse has 135 folders. It sells 21 folders and then sells 21 folders.,20261222
+125,92,-,42,50,+,20,Add 20,-5,45,70,65,A classroom has 92 pens. It sells 42 pens and then receives 20 more pens.,20261222
+126,123,-,32,91,+,21,Add 21,-10,81,112,102,A studio has 123 pencils. It sells 32 pencils and then receives 21 more pencils.,20261222
+127,88,+,12,100,+,24,Add 24,-10,90,124,114,A library has 88 erasers. It receives 12 more erasers and then receives 24 more erasers.,20261222
+128,52,-,18,34,-,19,Subtract 19,10,44,15,25,A library has 52 stickers. It sells 18 stickers and then sells 19 stickers.,20261222
+129,107,+,26,133,-,13,Subtract 13,-10,123,120,110,A classroom has 107 pencils. It receives 26 more pencils and then sells 13 pencils.,20261222
+130,74,-,32,42,+,4,Add 4,10,52,46,56,A classroom has 74 stickers. It sells 32 stickers and then receives 4 more stickers.,20261222
+131,111,-,43,68,+,20,Add 20,5,73,88,93,A studio has 111 stickers. It sells 43 stickers and then receives 20 more stickers.,20261222
+132,45,+,44,89,-,35,Subtract 35,10,99,54,64,A shop has 45 folders. It receives 44 more folders and then sells 35 folders.,20261222
+133,111,+,28,139,+,21,Add 21,-5,134,160,155,A shop has 111 markers. It receives 28 more markers and then receives 21 more markers.,20261222
+134,139,-,41,98,+,34,Add 34,-5,93,132,127,A warehouse has 139 pencils. It sells 41 pencils and then receives 34 more pencils.,20261222
+135,74,-,31,43,+,12,Add 12,-5,38,55,50,A warehouse has 74 stickers. It sells 31 stickers and then receives 12 more stickers.,20261222
+136,137,-,40,97,+,4,Add 4,-5,92,101,96,A classroom has 137 erasers. It sells 40 erasers and then receives 4 more erasers.,20261222
+137,41,+,13,54,+,18,Add 18,10,64,72,82,A office has 41 folders. It receives 13 more folders and then receives 18 more folders.,20261222
+138,103,+,40,143,+,33,Add 33,-10,133,176,166,A classroom has 103 folders. It receives 40 more folders and then receives 33 more folders.,20261222
+139,105,+,33,138,-,27,Subtract 27,5,143,111,116,A classroom has 105 pencils. It receives 33 more pencils and then sells 27 pencils.,20261222
+140,116,-,36,80,-,31,Subtract 31,-5,75,49,44,A shop has 116 markers. It sells 36 markers and then sells 31 markers.,20261222
+141,108,-,30,78,+,19,Add 19,5,83,97,102,A classroom has 108 pencils. It sells 30 pencils and then receives 19 more pencils.,20261222
+142,124,-,19,105,-,22,Subtract 22,-10,95,83,73,A warehouse has 124 folders. It sells 19 folders and then sells 22 folders.,20261222
+143,49,-,15,34,+,8,Add 8,-10,24,42,32,A studio has 49 folders. It sells 15 folders and then receives 8 more folders.,20261222
+144,100,+,29,129,+,33,Add 33,5,134,162,167,A shop has 100 pencils. It receives 29 more pencils and then receives 33 more pencils.,20261222
+145,94,-,32,62,+,30,Add 30,-10,52,92,82,A library has 94 rulers. It sells 32 rulers and then receives 30 more rulers.,20261222
+146,66,+,30,96,+,32,Add 32,10,106,128,138,A library has 66 erasers. It receives 30 more erasers and then receives 32 more erasers.,20261222
+147,110,+,21,131,-,26,Subtract 26,-10,121,105,95,A library has 110 markers. It receives 21 more markers and then sells 26 markers.,20261222
+148,114,-,29,85,+,25,Add 25,-5,80,110,105,A warehouse has 114 stickers. It sells 29 stickers and then receives 25 more stickers.,20261222
+149,49,+,12,61,+,6,Add 6,-10,51,67,57,A shop has 49 pencils. It receives 12 more pencils and then receives 6 more pencils.,20261222
+150,99,+,16,115,-,28,Subtract 28,5,120,87,92,A shop has 99 erasers. It receives 16 more erasers and then sells 28 erasers.,20261222
+151,60,+,42,102,-,32,Subtract 32,-5,97,70,65,A studio has 60 markers. It receives 42 more markers and then sells 32 markers.,20261222
+152,103,+,17,120,+,17,Add 17,-10,110,137,127,A classroom has 103 folders. It receives 17 more folders and then receives 17 more folders.,20261222
+153,62,-,26,36,-,5,Subtract 5,10,46,31,41,A classroom has 62 pens. It sells 26 pens and then sells 5 pens.,20261222
+154,76,+,42,118,-,22,Subtract 22,5,123,96,101,A warehouse has 76 erasers. It receives 42 more erasers and then sells 22 erasers.,20261222
+155,111,+,31,142,-,6,Subtract 6,-5,137,136,131,A studio has 111 folders. It receives 31 more folders and then sells 6 folders.,20261222
+156,132,+,26,158,-,18,Subtract 18,-10,148,140,130,A studio has 132 rulers. It receives 26 more rulers and then sells 18 rulers.,20261222
+157,112,+,17,129,+,34,Add 34,-10,119,163,153,A classroom has 112 markers. It receives 17 more markers and then receives 34 more markers.,20261222
+158,102,+,18,120,+,25,Add 25,5,125,145,150,A warehouse has 102 pencils. It receives 18 more pencils and then receives 25 more pencils.,20261222
+159,93,-,34,59,-,19,Subtract 19,10,69,40,50,A warehouse has 93 pens. It sells 34 pens and then sells 19 pens.,20261222
+160,137,+,37,174,+,6,Add 6,5,179,180,185,A shop has 137 erasers. It receives 37 more erasers and then receives 6 more erasers.,20261222

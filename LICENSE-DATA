@@ -1,0 +1,17 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Jeba Kishore J.
+
+The synthetic dataset (`dataset/exp22_frozen_dataset.csv`) and original project
+documentation covered by this notice (as specified in `LICENSING.md`) are
+licensed under the Creative Commons Attribution 4.0 International License.
+
+Official licence text and terms:
+https://creativecommons.org/licenses/by/4.0/
+
+Exclusions:
+This CC BY 4.0 grant does NOT apply to raw model-generated outputs
+(`raw_results/exp22_raw_results.csv`) or derived results
+(`analysis/exp22_scored_results.csv`, `analysis/exp22_statistical_report.md`,
+`analysis/exp22_power_sensitivity.csv`), which remain outside this licence grant
+pending licensing review.

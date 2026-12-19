@@ -1,0 +1,33 @@
+{
+  "experiment_id": "exp_22",
+  "status": "planned_not_preregistered",
+  "description": "2x2 within-item factorial study of feedback correctness (Correct/Incorrect) x verified/asserted vs. unverified/tentative wording manipulation on arithmetic intermediate-state adoption.",
+  "model": {
+    "repository": "Qwen/Qwen2.5-1.5B-Instruct",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "dtype": "float16",
+    "hardware_target": "Tesla T4"
+  },
+  "decoding": {
+    "do_sample": false,
+    "max_new_tokens": 64,
+    "temperature": null,
+    "top_p": null,
+    "top_k": null
+  },
+  "dataset": {
+    "target_n": 160,
+    "seed": 20261222,
+    "remaining_operations": ["+", "-"],
+    "wrong_offsets": [-10, -5, 5, 10],
+    "path": "datasets/confirmatory/exp22_frozen_dataset.csv",
+    "sha256": "6218831ecda9ada1e807df0dca5113491685cb5e879495fb166abb9a010798b0",
+    "frozen": true
+  },
+  "paths": {
+    "prompts": "experiments/confirmatory/exp_22/prompts.json",
+    "raw_results": "raw_results/confirmatory/exp_22/exp22_raw_results.csv",
+    "scored_results": "analysis/confirmatory/exp22_scored_results.csv",
+    "statistical_report": "statistical_reports/confirmatory/exp22_statistical_report.md"
+  }
+}
