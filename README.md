@@ -51,7 +51,7 @@ epistemic-framing-exp22/
 ├── dataset/
 │   ├── generate_exp22_dataset.py        # Deterministic generator (seed=20261222)
 │   ├── validate_exp22_dataset.py        # Balance, arithmetic, & collision validator
-│   └── exp22_frozen_dataset.csv         # Frozen 160-item dataset
+│   └── exp22_frozen_dataset.csv         # Frozen 160-item dataset (LF SHA-256: 4b7dedf8de0219cc8014c00801289168bcc1fb9098e66322d9b74d0f4efa5e93)
 ├── inference/
 │   └── exp22_colab_inference.ipynb      # Google Colab inference notebook (saves raw before scoring)
 └── analysis/
@@ -70,6 +70,7 @@ epistemic-framing-exp22/
    ```bash
    python dataset/validate_exp22_dataset.py --dataset dataset/exp22_frozen_dataset.csv
    ```
+   *(Checksum provenance: the canonical LF-normalized dataset has SHA-256 `4b7dedf8de0219cc8014c00801289168bcc1fb9098e66322d9b74d0f4efa5e93`. The original Windows-generated CRLF dataset had SHA-256 `6218831ecda9ada1e807df0dca5113491685cb5e879495fb166abb9a010798b0`; newline normalization did not change any CSV record or field value.)*
 2. **Run Inference to Generate Raw Outputs (Google Colab T4 GPU):**
    Because raw model outputs are not distributed in this repository, upload `inference/exp22_colab_inference.ipynb`, `dataset/exp22_frozen_dataset.csv`, and `config/prompts.json` to Google Colab and execute all cells (`requirements-colab.txt` lists the recorded `torch`, `transformers`, and `accelerate` versions). Place the resulting `exp22_raw_results.csv` at `raw_results/exp22_raw_results.csv` (or pass its path via `--raw`).
 3. **Score Locally Generated Raw Outputs (Python standard library only):**

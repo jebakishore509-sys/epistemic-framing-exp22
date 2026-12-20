@@ -21,7 +21,9 @@
     "remaining_operations": ["+", "-"],
     "wrong_offsets": [-10, -5, 5, 10],
     "path": "datasets/confirmatory/exp22_frozen_dataset.csv",
-    "sha256": "6218831ecda9ada1e807df0dca5113491685cb5e879495fb166abb9a010798b0",
+    "sha256": "4b7dedf8de0219cc8014c00801289168bcc1fb9098e66322d9b74d0f4efa5e93",
+    "historical_crlf_sha256": "6218831ecda9ada1e807df0dca5113491685cb5e879495fb166abb9a010798b0",
+    "checksum_note": "Canonical LF-normalized CSV SHA-256 is 4b7dedf8de0219cc8014c00801289168bcc1fb9098e66322d9b74d0f4efa5e93; original Windows-generated CRLF CSV had SHA-256 6218831ecda9ada1e807df0dca5113491685cb5e879495fb166abb9a010798b0 with identical records and field values.",
     "frozen": true
   },
   "paths": {

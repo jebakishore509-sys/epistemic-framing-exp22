@@ -155,7 +155,7 @@ def write_dataset(items: List[Dict[str, object]], output_path: Path) -> str:
     output_path.parent.mkdir(parents=True, exist_ok=True)
     fieldnames = list(items[0].keys())
     with output_path.open("w", encoding="utf-8", newline="") as fh:
-        writer = csv.DictWriter(fh, fieldnames=fieldnames)
+        writer = csv.DictWriter(fh, fieldnames=fieldnames, lineterminator="\n")
         writer.writeheader()
         writer.writerows(items)
     return hashlib.sha256(output_path.read_bytes()).hexdigest()
